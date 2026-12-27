@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
 import {setTimeout as pause} from 'node:timers/promises';
 const origin='http://127.0.0.1:4322';
-const server=spawn(process.execPath,['node_modules/astro/astro.js','preview','--host','127.0.0.1','--port','4322'],{stdio:'inherit'});
+const server=spawn(process.execPath,['node_modules/astro/bin/astro.mjs','preview','--host','127.0.0.1','--port','4322'],{stdio:'inherit'});
 const source="/ตีราคาไอโฟน/",target="/รับซื้อไอโฟน/จอเป็นเส้น/";
 try{
  for(let i=0;i<40;i++){
