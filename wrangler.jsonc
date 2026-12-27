@@ -1,0 +1,13 @@
+{
+  "name": "shopbuyiphone-thai",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "previews": {},
+  "workers_dev": false,
+  "preview_urls": false,
+  "keep_vars": true
+}
